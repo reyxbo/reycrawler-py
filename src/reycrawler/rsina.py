@@ -190,7 +190,7 @@ def crawl_sina_stock_info(code: str | list[str]) -> list[SinaStockInfo]:
                 }
 
             # US.
-            case 36 | 30:
+            case 30 | 36 | 38:
                 (
                     stock_name,
                     stock_price,

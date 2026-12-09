@@ -283,6 +283,8 @@ class CrawlerDouban(CrawlerBase):
             response_json = response.json()
             items: list[dict] = response_json['items']
             for item in items:
+                if 'id' not in item:
+                    continue
                 id_ = int(item['id'])
 
                 ### Exist.
